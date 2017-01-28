@@ -31,7 +31,7 @@
 |-
 || XEP-0199 || Ping - Connection and server availability check || Implemented in DJabberd::Plugin::Ping
 |-
-|| XEP-0203 || Delayed Delivery - handle non-real-time delivery || Implemented in DJabberd::Delivery::OfflineMessage as reusable <delay> tag injection call
+|| XEP-0203 || Delayed Delivery - handle non-real-time delivery || Implemented in [[DJabberd::Delivery::OfflineStorage|https://github.com/rufferson/DJabberd-Delivery-OfflineStorage]] as reusable <delay/> tag injection call
 |-
 || XEP-0220 || Server Dialback - DNS based S2S Authentication || Implemented in Core (DJabberd::DialbackParams, DJabbers::Stanza::DialbackResult/Verify, DJabberd::Connection::ServerIn/Out, etc.)
 |-
