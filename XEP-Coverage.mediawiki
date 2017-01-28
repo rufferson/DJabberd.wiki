@@ -17,17 +17,17 @@
 |-
 || XEP-0115 || Entity Capabilities - improve service discovery by hashing static features || Implemented in Core (v0.86+ DJabberd::Caps), although server optimisation is not implemented, only digest generation and validation, as well as advertises own capabilities in stream features.
 |-
-|| XEP-0126 || Invisibility - hide own presence || Implemented as part of DJabberd::Plugin::Privacy together with XEP-0186
+|| XEP-0126 || Invisibility - hide own presence || Implemented as part of [[DJabberd::Plugin::Privacy|https://github.com/rufferson/DJabberd-Plugin-Privacy]] together with XEP-0186
 |-
-|| XEP-0160 || Offline Messages - store messages while offline || Implemented in DJabberd::Delivery::OfflineStorage (v0.05+)
+|| XEP-0160 || Offline Messages - store messages while offline || Implemented in [[DJabberd::Delivery::OfflineStorage|https://github.com/rufferson/DJabberd-Delivery-OfflineStorage]] (v0.05+)
 |-
-|| XEP-0163 || Personal Eventing Protocol (PEP) || Implemented in DJabberd::Plugin::PEP - partial implementation, no official XEP-0060 implementation hence only presence-based subsription and no (PEP-)node configuration.
+|| XEP-0163 || Personal Eventing Protocol (PEP) || Implemented in [[DJabberd::Plugin::PEP|https://github.com/rufferson/DJabberd-Plugin-PEP]] - partial implementation, no official XEP-0060 implementation hence only presence-based subsription and no (PEP-)node configuration.
 |-
 || XEP-0186 || Invisible Command (Deferred) - simplified XEP-0126 || Implemented in [[DJabberd::Plugin::Privacy|https://github.com/rufferson/DJabberd-Plugin-Privacy]]
 |-
 || XEP-0191 || Blocking Command - simplified XEP-0016 || Implemented in [[DJabberd::Plugin::Privacy|https://github.com/rufferson/DJabberd-Plugin-Privacy]]
 |-
-|| XEP-0198 || Stream Management - Controllable and resumable connection || Implemented in DJabberd::Plugin::SMX
+|| XEP-0198 || Stream Management - Controllable and resumable connection || Implemented in [[DJabberd::Plugin::SMX|https://github.com/rufferson/DJabberd-Plugin-SMX]]
 |-
 || XEP-0199 || Ping - Connection and server availability check || Implemented in DJabberd::Plugin::Ping
 |-
@@ -35,9 +35,9 @@
 |-
 || XEP-0220 || Server Dialback - DNS based S2S Authentication || Implemented in Core (DJabberd::DialbackParams, DJabbers::Stanza::DialbackResult/Verify, DJabberd::Connection::ServerIn/Out, etc.)
 |-
-|| XEP-0280 || Message Carbons - relay conversation to all connected resources || Implemented in DJabberd::Plugin::Carbons
+|| XEP-0280 || Message Carbons - relay conversation to all connected resources || Implemented in [[DJabberd::Plugin::Carbons|https://github.com/rufferson/DJabberd-Plugin-Carbons]]
 |-
-|| XEP-0288 || Bidirectional Server Connection - use single TCP/TLS connection for S2S || Implemented in DJabberd::Connection::ServerBiDi extension
+|| XEP-0288 || Bidirectional Server Connection - use single TCP/TLS connection for S2S || Implemented in [[DJabberd::Connection::ServerBiDi|https://github.com/rufferson/DJabberd-Connection-S2SBiDi]] extension
 |-
-|| XEP-0352 || Client State Indication (Deferred) - Allow server to optimize delivery || Implemented in DJabberd::Plugin::SMX
+|| XEP-0352 || Client State Indication (Deferred) - Allow server to optimize delivery || Implemented in [[DJabberd::Plugin::SMX|https://github.com/rufferson/DJabberd-Plugin-SMX]]
 |}
