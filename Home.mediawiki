@@ -1,6 +1,6 @@
 Welcome to the DJabberd wiki!
 
-== DJabberd - XMPP server in Perl
+== DJabberd - XMPP server in Perl ==
 
 For general information look at README
 
