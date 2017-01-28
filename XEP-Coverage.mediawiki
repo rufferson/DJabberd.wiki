@@ -1,7 +1,7 @@
 {|
 || XEP || Description || Status
 |-
-|| XEP-0016 || Privacy Lists - Personal XMPP Firewall in server || Implemented in DJabberd::Plugin::Privacy
+|| [[XEP-0016|http://xmpp.org/extensions/xep-0016.html]] || Privacy Lists - Personal XMPP Firewall in server || Implemented in [[DJabberd::Plugin::Privacy|https://github.com/rufferson/DJabberd-Plugin-Privacy]]
 |-
 || XEP-0030 || Service Discovery - Capability information retrieval || Implemented in Core (DJabberd::IQ), extendable via IQ hook - each plugin injects own identity/feature and handles its processing.
 |-
