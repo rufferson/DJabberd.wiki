@@ -1,0 +1,7 @@
+Welcome to the DJabberd wiki!
+
+== DJabberd - XMPP server in Perl
+
+For general information look at README
+
+[[XEP Coverage]]
