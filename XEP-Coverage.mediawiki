@@ -23,9 +23,9 @@
 |-
 || XEP-0163 || Personal Eventing Protocol (PEP) || Implemented in DJabberd::Plugin::PEP - partial implementation, no official XEP-0060 implementation hence only presence-based subsription and no (PEP-)node configuration.
 |-
-|| XEP-0186 || Invisible Command (Deferred) - simplified XEP-0126 || Implemented in DJabberd::Plugin::Privacy
+|| XEP-0186 || Invisible Command (Deferred) - simplified XEP-0126 || Implemented in [[DJabberd::Plugin::Privacy|https://github.com/rufferson/DJabberd-Plugin-Privacy]]
 |-
-|| XEP-0191 || Blocking Command - simplified XEP-0016 || Implemented in DJabberd::Plugin::Privacy
+|| XEP-0191 || Blocking Command - simplified XEP-0016 || Implemented in [[DJabberd::Plugin::Privacy|https://github.com/rufferson/DJabberd-Plugin-Privacy]]
 |-
 || XEP-0198 || Stream Management - Controllable and resumable connection || Implemented in DJabberd::Plugin::SMX
 |-
