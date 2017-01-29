@@ -13,7 +13,7 @@
 |-
 || [[XEP-0077|http://xmpp.org/extensions/xep-0077.html]] || Inband Registration - Create account right from client || Implemented in Core (DJabberd::IQ), extendable via RegisterJID/UnregisterJID hook chains.
 |-
-|| [[XEP-0090|http://xmpp.org/extensions/xep-0090.html]] || Entity Time - discover entity localtime (superseded by XEP-0202) || Implemented in DJabberd::Plugin::EntityTime (DJabberd-EntityTime)
+|| [[XEP-0090|http://xmpp.org/extensions/xep-0090.html]] || Entity Time (Obsolete) - discover entity's localtime || Implemented in DJabberd::Plugin::EntityTime (DJabberd-EntityTime)
 |-
 || [[XEP-0114|http://xmpp.org/extensions/xep-0114.html]] || Jabber Component Protocol - Extend XMPP Server with external extensions || Implemented in Core (DJabberd::Component::External, DJabberd::Connection::ComponentIn/Out)
 |-
