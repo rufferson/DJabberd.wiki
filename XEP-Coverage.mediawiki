@@ -13,6 +13,8 @@
 |-
 || [[XEP-0077|http://xmpp.org/extensions/xep-0077.html]] || Inband Registration - Create account right from client || Implemented in Core (DJabberd::IQ), extendable via RegisterJID/UnregisterJID hook chains.
 |-
+|| [[XEP-0090|http://xmpp.org/extensions/xep-0090.html]] || Entity Time - discover entity localtime (superseded by XEP-0202) || Implemented in DJabberd::Plugin::EntityTime (DJabberd-EntityTime)
+|-
 || [[XEP-0114|http://xmpp.org/extensions/xep-0114.html]] || Jabber Component Protocol - Extend XMPP Server with external extensions || Implemented in Core (DJabberd::Component::External, DJabberd::Connection::ComponentIn/Out)
 |-
 || [[XEP-0115|http://xmpp.org/extensions/xep-0115.html]] || Entity Capabilities - improve service discovery by hashing static features || Implemented in Core (v0.86+ DJabberd::Caps), although server optimisation is not implemented, only digest generation and validation, as well as advertises own capabilities in stream features.
@@ -30,6 +32,8 @@
 || [[XEP-0198|http://xmpp.org/extensions/xep-0198.html]] || Stream Management - Controllable and resumable connection || Implemented in [[DJabberd::Plugin::SMX|https://github.com/rufferson/DJabberd-Plugin-SMX]]
 |-
 || [[XEP-0199|http://xmpp.org/extensions/xep-0199.html]] || Ping - Connection and server availability check || Implemented in DJabberd::Plugin::Ping
+|-
+|| [[XEP-0202|http://xmpp.org/extensions/xep-0202.html]] || Entity Time - discover entity localtime || Implemented in DJabberd::Plugin::EntityTime (DJabberd-EntityTime)
 |-
 || [[XEP-0203|http://xmpp.org/extensions/xep-0203.html]] || Delayed Delivery - handle non-real-time delivery || Implemented in [[DJabberd::Delivery::OfflineStorage|https://github.com/rufferson/DJabberd-Delivery-OfflineStorage]] as reusable <delay/> tag injection call
 |-
