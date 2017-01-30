@@ -9,7 +9,7 @@
 |-
 || [[XEP-0048|http://xmpp.org/extensions/xep-0048.html]] || Bookmarks - MUC rooms bookmarks || Supported by XEP-0049 implementation (Private XML Storage), Supported by XEP-0163 (PEP) persistent-node implementation
 |-
-|| [[XEP-0049|http://xmpp.org/extensions/xep-0049.html]] || Private XML Storage - generic user storage || Implemented in DJabberd::Plugin::PrivateStorage
+|| [[XEP-0049|http://xmpp.org/extensions/xep-0049.html]] || Private XML Storage - generic user storage || Implemented in [[DJabberd::Plugin::PrivateStorage|https://github.com/gitpan/DJabberd-Plugin-PrivateStorage]]
 |-
 || [[XEP-0054|http://xmpp.org/extensions/xep-0054.html]] || vCard-temp - vCard XML over IQ || Implemented in DJabberd::Plugin::VCard ([[DJabberd-VCard|https://github.com/rufferson/DJabberd-VCard]]) and similar
 |-
