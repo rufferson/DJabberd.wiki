@@ -4,7 +4,7 @@ Welcome to the DJabberd wiki!
 
 For general information look at [[README|https://github.com/rufferson/DJabberd/blob/master/README.md]]
 
-Look at [[XEP Coverage]] for the list of available plugins covering various extensions.
+See [[XEP Coverage]] for the list of available plugins covering various extensions.
 === Core Support ===
 DJabberd was written to be compliant with older RFC3920/21 mostly, however newer [[RFC6120|https://tools.ietf.org/html/rfc6120]]/[[6121|https://tools.ietf.org/html/rfc6121]] is compatible in many places with older specification and with a time DJabberd has grown to support many missing elements.
 === Optional Features support ===
