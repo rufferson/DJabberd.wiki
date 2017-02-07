@@ -27,6 +27,8 @@
 |-
 || [[XEP-0163|http://xmpp.org/extensions/xep-0163.html]] || Personal Eventing Protocol (PEP) || Implemented in [[DJabberd::Plugin::PEP|https://github.com/rufferson/DJabberd-Plugin-PEP]] - partial implementation, no official XEP-0060 implementation hence only presence-based subscription and no (PEP-)node configuration.
 |-
+|| [[XEP-0178|http://xmpp.org/extensions/xep-0178.html]] || SASL External - best practices || Implemented in Core (v0.86+ in DJabberd::SASL::Connection::External, DJabberd::SASL::AuthenSASL, DJabberd::Stanza::SASL) 
+|-
 || [[XEP-0186|http://xmpp.org/extensions/xep-0186.html]] || Invisible Command (Deferred) - simplified XEP-0126 || Implemented in [[DJabberd::Plugin::Privacy|https://github.com/rufferson/DJabberd-Plugin-Privacy]]
 |-
 || [[XEP-0191|http://xmpp.org/extensions/xep-0191.html]] || Blocking Command - simplified XEP-0016 || Implemented in [[DJabberd::Plugin::Privacy|https://github.com/rufferson/DJabberd-Plugin-Privacy]]
