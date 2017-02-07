@@ -43,7 +43,9 @@
 |-
 || [[XEP-0203|http://xmpp.org/extensions/xep-0203.html]] || Delayed Delivery - handle non-real-time delivery || Implemented in [[DJabberd::Delivery::OfflineStorage|https://github.com/rufferson/DJabberd-Delivery-OfflineStorage]] as reusable <delay/> tag injection call
 |-
-|| [[XEP-0220|http://xmpp.org/extensions/xep-0220.html]] || Server Dialback - DNS based S2S Authentication || Implemented in Core (DJabberd::DialbackParams, DJabbers::Stanza::DialbackResult/Verify, DJabberd::Connection::ServerIn/Out, etc.)
+|| [[XEP-0237|http://xmpp.org/extensions/xep-0237.html]] || Roster Versioning - Send Roster delta if client cached it || Implemented in Core (0.86+: DJabberd::Roster, DJabberd::RosterItem, DJabberd::RosterStorage, DJabberd::IQ). Storage plugin must support record versions to enable it.
+|-
+|| [[XEP-0220|http://xmpp.org/extensions/xep-0220.html]] || Server Dialback - DNS based S2S Authentication || Implemented in Core (DJabberd::DialbackParams, DJabberd::Stanza::DialbackResult/Verify, DJabberd::Connection::ServerIn/Out, etc.)
 |-
 || [[XEP-0280|http://xmpp.org/extensions/xep-0280.html]] || Message Carbons - relay conversation to all connected resources || Implemented in [[DJabberd::Plugin::Carbons|https://github.com/rufferson/DJabberd-Plugin-Carbons]]
 |-
