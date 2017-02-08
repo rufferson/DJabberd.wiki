@@ -15,6 +15,8 @@
 |-
 || [[XEP-0077|http://xmpp.org/extensions/xep-0077.html]] || Inband Registration - Create account right from client || Implemented in Core (DJabberd::IQ), extendable via RegisterJID/UnregisterJID hook chains.
 |-
+|| [[XEP-0078|http://xmpp.org/extensions/xep-0078.html]] || IQ Authentication (Obsolete) - Non-SASL Authentication (compat) || Implemented in Core (DJabberd::IQ), extendable via GetPassword/CheckDigest/CheckCleartext hook chains.
+|-
 || [[XEP-0090|http://xmpp.org/extensions/xep-0090.html]] || Entity Time (Obsolete) - discover entity's localtime || Implemented in DJabberd::Plugin::EntityTime ([[DJabberd-EntityTime|https://github.com/gitpan/DJabberd-EntityTime]])
 |-
 || [[XEP-0114|http://xmpp.org/extensions/xep-0114.html]] || Jabber Component Protocol - Extend XMPP Server with external extensions || Implemented in Core (DJabberd::Component::External, DJabberd::Connection::ComponentIn/Out)
@@ -43,9 +45,9 @@
 |-
 || [[XEP-0203|http://xmpp.org/extensions/xep-0203.html]] || Delayed Delivery - handle non-real-time delivery || Implemented in [[DJabberd::Delivery::OfflineStorage|https://github.com/rufferson/DJabberd-Delivery-OfflineStorage]] as reusable <delay/> tag injection call
 |-
-|| [[XEP-0237|http://xmpp.org/extensions/xep-0237.html]] || Roster Versioning - Send Roster delta if client cached it || Implemented in Core (0.86+: DJabberd::Roster, DJabberd::RosterItem, DJabberd::RosterStorage, DJabberd::IQ). Storage plugin must support record versions to enable it.
-|-
 || [[XEP-0220|http://xmpp.org/extensions/xep-0220.html]] || Server Dialback - DNS based S2S Authentication || Implemented in Core (DJabberd::DialbackParams, DJabberd::Stanza::DialbackResult/Verify, DJabberd::Connection::ServerIn/Out, etc.)
+|-
+|| [[XEP-0237|http://xmpp.org/extensions/xep-0237.html]] || Roster Versioning - Send Roster delta if client cached it || Implemented in Core (0.86+: DJabberd::Roster, DJabberd::RosterItem, DJabberd::RosterStorage, DJabberd::IQ). Storage plugin must support record versions to enable it.
 |-
 || [[XEP-0280|http://xmpp.org/extensions/xep-0280.html]] || Message Carbons - relay conversation to all connected resources || Implemented in [[DJabberd::Plugin::Carbons|https://github.com/rufferson/DJabberd-Plugin-Carbons]]
 |-
