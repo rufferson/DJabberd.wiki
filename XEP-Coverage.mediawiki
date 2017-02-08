@@ -6,6 +6,10 @@ DJabberd targets to be a Perl Toolkit for XMPP, from which you can build a solut
 
 <hr>
 
+== List of supported XEPs ==
+
+Implemented either in core or in external plugins
+
 {|
 || XEP || Description || Status
 |-
