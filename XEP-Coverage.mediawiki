@@ -61,5 +61,5 @@ Implemented either in core or in external plugins
 |-
 || [[XEP-0288|http://xmpp.org/extensions/xep-0288.html]] || Bidirectional Server Connection - use single TCP/TLS connection for S2S || Implemented in [[DJabberd::Connection::ServerBiDi|https://github.com/rufferson/DJabberd-Connection-S2SBiDi]] extension
 |-
-|| [[XEP-0352|http://xmpp.org/extensions/xep-0352.html]] || Client State Indication (Deferred) - Allow server to optimize delivery || Implemented in [[DJabberd::Plugin::SMX|https://github.com/rufferson/DJabberd-Plugin-SMX]]
+|| [[XEP-0352|http://xmpp.org/extensions/xep-0352.html]] || Client State Indication (Deferred) - Allow server to optimize delivery || Implemented in [[DJabberd::Plugin::SMX|https://github.com/rufferson/DJabberd-Plugin-SMX]] together with [[google:queue|https://mail.jabber.org/pipermail/summit/2010-February/000528.html]] equivalent support 
 |}
