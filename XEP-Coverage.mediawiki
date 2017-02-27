@@ -9,7 +9,7 @@ Implemented either in core or in external plugins
 {|
 || XEP || Description || Status
 |-
-|| [[XEP-0004|http://xmpp.org/extensions/xep-0004.html]] || Data Forms - Complex data exchange || Parsing/Representation implemented in Core (0.86+ DJabberd::Caps::Form)
+|| [[XEP-0004|http://xmpp.org/extensions/xep-0004.html]] || Data Forms - Complex data exchange || Parsing/Representation implemented in Core (0.86+ DJabberd::Form)
 |-
 || [[XEP-0016|http://xmpp.org/extensions/xep-0016.html]] || Privacy Lists - Personal XMPP Firewall in server || Implemented in [[DJabberd::Plugin::Privacy|https://github.com/rufferson/DJabberd-Plugin-Privacy]]
 |-
