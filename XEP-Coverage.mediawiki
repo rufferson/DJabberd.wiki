@@ -71,5 +71,5 @@ Implemented either in core or in external plugins
 |-
 || [[XEP-0359|http://xmpp.org/extensions/xep-0359.html]] || Unique and Stable Stanza IDs || Implemented as part of [[DJabberd::Plugin::MAM|https://github.com/rufferson/DJabberd-Plugin-MAM]] to handle origin-id element
 |-
-|| [[XEP-0363|http://xmpp.org/extensions/xep-0363.html]] || HTTP File Upload || Implemented in DJabberd::Component::HTTPUpload|https://github.com/rufferson/DJabberd-Plugin-HTTPUpload]] for both component service and FCGI web-app
+|| [[XEP-0363|http://xmpp.org/extensions/xep-0363.html]] || HTTP File Upload || Implemented in [[DJabberd::Component::HTTPUpload|https://github.com/rufferson/DJabberd-Plugin-HTTPUpload]] for both component service and FCGI web-app
 |}
