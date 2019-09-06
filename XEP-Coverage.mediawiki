@@ -63,7 +63,13 @@ Implemented either in core or in external plugins
 |-
 || [[XEP-0288|http://xmpp.org/extensions/xep-0288.html]] || Bidirectional Server Connection - use single TCP/TLS connection for S2S || Implemented in [[DJabberd::Connection::ServerBiDi|https://github.com/rufferson/DJabberd-Connection-S2SBiDi]] extension
 |-
+|| [[XEP-0313|http://xmpp.org/extensions/xep-0313.html]] || Message Archive Management || Implemented as in-memory-only buffer in DJabberd::Plugin::MAM|https://github.com/rufferson/DJabberd-Plugin-MAM]] but extendable to support persistent storage
+|-
 || [[XEP-0352|http://xmpp.org/extensions/xep-0352.html]] || Client State Indication (Deferred) - Allow server to optimize delivery || Implemented in [[DJabberd::Plugin::SMX|https://github.com/rufferson/DJabberd-Plugin-SMX]] together with [[google:queue|https://mail.jabber.org/pipermail/summit/2010-February/000528.html]] equivalent support 
 |-
 || [[XEP-0357|http://xmpp.org/extensions/xep-0357.html]] || Push Notifications (for mobile platforms) || Implemented in [[DJabberd::Plugin::Push|https://github.com/rufferson/DJabberd-Plugin-Push]] plugin as server-only implementation plugin - needs actual ''App Server'' to push to mobile OS push servers
+|-
+|| [[XEP-0359|http://xmpp.org/extensions/xep-0359.html]] || Unique and Stable Stanza IDs || Implemented as part of DJabberd::Plugin::MAM|https://github.com/rufferson/DJabberd-Plugin-MAM]] to handle origin-id element
+|-
+|| [[XEP-0363|http://xmpp.org/extensions/xep-0363.html]] || HTTP File Upload || Implemented in DJabberd::Component::HTTPUpload|https://github.com/rufferson/DJabberd-Plugin-HTTPUpload]] for both component service and FCGI web-app
 |}
