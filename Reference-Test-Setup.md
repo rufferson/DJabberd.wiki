@@ -46,7 +46,7 @@ git clone git@github.com:rufferson/DJabberd-Delivery-OfflineStorage.git
 git clone git@github.com:rufferson/DJabberd-Plugin-Carbons.git
 git clone git@github.com:rufferson/DJabberd-Plugin-MAM.git
 git clone git@github.com:rufferson/DJabberd-Plugin-PEP.git
-git clone git@github.com:rufferson/DJabberd-Plugin-Ping-0.46.git
+git clone git@github.com:rufferson/DJabberd-Plugin-Ping.git
 git clone git@github.com:rufferson/DJabberd-Plugin-Privacy.git
 git clone git@github.com:rufferson/djabberd-privatestorage.git
 git clone git@github.com:rufferson/DJabberd-Plugin-Push.git
