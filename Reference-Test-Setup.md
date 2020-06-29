@@ -204,7 +204,7 @@ UMask=0007
 ExecStartPre=/usr/bin/rm -f $FCGI_SOCKET_PATH
 ExecStart=/usr/bin/perl -wT  /usr/local/share/perl5/site_perl/DJabberd/Component/HTTPUpload.pl
 Restart=always
-User=djabberd
+User=xmpp
 Group=http
 
 [Install]
