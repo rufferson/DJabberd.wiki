@@ -83,7 +83,7 @@ This sets conservative logging on the console but you can always extend it with 
 ```
 vim /etc/djabberd/djabberd.conf
 SSLCertificateFile /etc/ssl/certs/cert.pem
-SSLCertificateKeyFile /var/spool/djabberd/cert.key
+SSLCertificateKeyFile /srv/xmpp/cert.key
 SSLCertificateChainFile /etc/ssl/certs/full.pem
 SSLCACertificateFile /etc/ssl/cert.pem
 SSLCACertificatePath /etc/ssl/certs
