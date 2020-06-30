@@ -10,10 +10,9 @@ Platform setup is mostly about preparing the system - installing and configuring
 
 - Async Event Engine: `pacman -Su perl-danga-socket`
 - Log and Debug: `pacman -Su perl-log-log4perl`
-- XML Parser: `pacman -Su perl-xml-sax perl-xml-libxml`
+- XML Parser: `pacman -Su perl-xml-libxml`
 - JID normalisation: `pacman -Su perl-unicode-stringprep`
 - TLS Encryption / Crypto EVP: `pacman -Su perl-net-ssleay`
-- DialBack computation: `pacman -Su perl-digest-hmac`
 - Resolvers: `pacman -Su perl-net-dns`
 - IPv6 support: `pacman -Su perl-io-socket-inet6`
 - SASL Handler: `pacman -Su perl-authen-sasl`
