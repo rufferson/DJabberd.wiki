@@ -113,7 +113,7 @@ ClientSSLTransport DJabberd::Connection::ClientIn
         RequireSSLS2S y
         <Plugin DJabberd::SASL::AuthenSASL>
                 Optional n
-                Mechanisms PLAIN LOGIN EXTERNAL
+                Mechanisms PLAIN LOGIN EXTERNAL SCRAM-SHA-1 SCRAM-SHA-1-PLUS SCRAM-SHA-512 SCRAM-SHA-512-PLUS
         </Plugin>
 
         <Plugin DJabberd::Authen::SQLite>
