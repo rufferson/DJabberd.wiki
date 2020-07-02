@@ -18,5 +18,4 @@ Following optional features are supported by the core implementation:
 
 ### Missing features:
 
-* SASL SCRAM - SASL itself is supported through pluggable providers, however core implementation does not attempt to enforce any particular method. SASL::Auth though is forced to use ::Perl driver which does not support SCRAM& methods.
 * Pre-approved subscription
