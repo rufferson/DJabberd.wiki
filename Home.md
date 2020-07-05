@@ -15,6 +15,7 @@ DJabberd does maintain compatibility with obsolete RFC3920/3921 (aka stream v0.9
 Following optional features are supported by the core implementation:
 * S2S Connection - disabled by default but are shipped out of the box with Server Dialback [XEP-0220] and SASL EXTERNAL [XEP-0178] authentication
 * Roster Versioning - the core supports ver attribute and handles versioned roster items, however RosterStorage must support them as well. 
+* SCRAM-SHA-512-PLUS - RFC mandates SCRAM-SHA-1 at the least, -PLUS is supported with tls-unique, tls-server-end-point and tls-exporter binding types.
 
 ### Missing features:
 
