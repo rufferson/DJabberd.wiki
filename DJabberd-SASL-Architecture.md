@@ -31,7 +31,7 @@ The Authen::SASL object is created with callbacks connected to hooks CheckCleart
 
 Finally DJabberd::Stanza::SASL::handle_auth is making server_start call on the Authen::SASL wrapper which based on chosen method generates (and DJabberd::Stanza::SASL sends) success/failure or challenge 
 
-Current implementation of the Authen::SASL [supports only](https://metacpan.org/source/GBARR/Authen-SASL-2.16/lib/Authen/SASL/Perl) EXTERNAL, PLAIN, LOGIN, CRAM_MD5, DIGEST_MD5, GSSAPI and ANONYMOUS methods.
+Current implementation of the Authen::SASL [supports only](https://metacpan.org/source/GBARR/Authen-SASL-2.16/lib/Authen/SASL/Perl) EXTERNAL, PLAIN, LOGIN, CRAM_MD5, DIGEST_MD5, GSSAPI and ANONYMOUS methods. To support additional mechanisms DJabberd::SASL::AuthenSASL injects additional implementations (mechanisms) into Authen::SASL::Perl:: namespace for it to be able to create necessary mechanism ancestors.
 
 ## Low Level Details
 
