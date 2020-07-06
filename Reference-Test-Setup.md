@@ -24,7 +24,7 @@ And additional prerequisites (required by essential plugins):
 
 Create unprivileged account and sandbox:
 ```
-# useradd -h /srv/xmpp -G http -s /bin/nologin xmpp
+# useradd -d /srv/xmpp -G http -s /bin/nologin xmpp
 # mkdir /srv/xmpp
 # chown xmpp:xmpp /srv/xmpp
 # chmod 770 /srv/xmpp
