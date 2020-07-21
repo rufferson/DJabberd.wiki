@@ -127,10 +127,6 @@ ClientSSLTransport DJabberd::Connection::ClientIn
                 Database roster.sqlite
         </Plugin>
 
-        <Plugin DJabberd::Plugin::VCard::SQLite>
-                Database contacts.sqlite
-        </Plugin>
-
         <Plugin DJabberd::Plugin::PrivateStorage::SpoolDirectory>
                 Directory /srv/xmpp/private_storage
         </Plugin>
@@ -153,6 +149,7 @@ ClientSSLTransport DJabberd::Connection::ClientIn
         </Plugin>
 
         <Plugin DJabberd::Plugin::PEP />
+        <Plugin DJabberd::Plugin::VCard::PEP/>
         <Plugin DJabberd::Plugin::Carbons />
         <Plugin DJabberd::Plugin::Push />
 
