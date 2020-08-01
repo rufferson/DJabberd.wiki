@@ -53,6 +53,7 @@ git clone git@github.com:rufferson/DJabberd-Plugin-SMX.git
 git clone git@github.com:rufferson/DJabberd-RosterStorage-SQLite.git
 git clone git@github.com:rufferson/DJabberd-VCard.git
 git clone git@github.com:rufferson/DJabberd-Authen-SQLite.git
+git clone git@github.com:rufferson/DJabberd-Component-S5P.git
 ```
 You'll also need `DJabberd-EntityTime-0.03` which you can get from [CPAN](https://metacpan.org/pod/DJabberd::Plugin::EntityTime) and last one - Authen::SQLite you can grab there as well if I still didn't push my repo (minor tweaks - configurable registration).
 
@@ -146,6 +147,13 @@ ClientSSLTransport DJabberd::Connection::ClientIn
                 host upload
                 url https://im.ruff.mobi/xmpp/upload
                 dbfile http-upload.sqlite
+        </Plugin>
+
+        ChildService s5p.im.ruff.mobi SOCKS5 Proxy
+        <Plugin DJabberd::Component::S5P>
+                Host    s5p
+                Port    5280
+                ExtIP   im.ruff.mobi
         </Plugin>
 
         <Plugin DJabberd::Plugin::PEP />
