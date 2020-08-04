@@ -54,6 +54,7 @@ git clone git@github.com:rufferson/DJabberd-RosterStorage-SQLite.git
 git clone git@github.com:rufferson/DJabberd-VCard.git
 git clone git@github.com:rufferson/DJabberd-Authen-SQLite.git
 git clone git@github.com:rufferson/DJabberd-Component-S5P.git
+git clone git@github.com:rufferson/DJabberd-Plugin-XDisco.git
 ```
 You'll also need `DJabberd-EntityTime-0.03` which you can get from [CPAN](https://metacpan.org/pod/DJabberd::Plugin::EntityTime) and last one - Authen::SQLite you can grab there as well if I still didn't push my repo (minor tweaks - configurable registration).
 
