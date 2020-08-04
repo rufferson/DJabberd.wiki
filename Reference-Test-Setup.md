@@ -156,6 +156,12 @@ ClientSSLTransport DJabberd::Connection::ClientIn
                 ExtIP   im.ruff.mobi
         </Plugin>
 
+        <Plugin DJabberd::Plugin::XDisco>
+                ServiceURI stun:im.ruff.mobi:3478?transport=udp
+                ServiceURI turn:im.ruff.mobi:3478?transport=udp
+                ServiceURI turns:im.ruff.mobi:8443?transport=tcp
+                ServiceCreds stc:im.ruff.mobi?hmac=sha1&psk=DJabberWocky
+        </Plugin>
         <Plugin DJabberd::Plugin::PEP />
         <Plugin DJabberd::Plugin::VCard::PEP/>
         <Plugin DJabberd::Plugin::Carbons />
