@@ -103,7 +103,7 @@ SSLDHparamFile /etc/ssl/dhparam.pem
 
 PidFile /srv/xmpp/daemon.pid
 
-SSLPort /tmp/_djabberd.sock
+SSLPort /tmp/_djabberd.sock g+http
 
 S2SServerTransport DJabberd::Connection::ServerBiDi
 S2SClientTransport DJabberd::Connection::ServerBiDi
