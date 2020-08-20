@@ -80,7 +80,7 @@ log4perl.appender.screen.layout.ConversionPattern = %P %-5p %-40c %m %n
 log4perl.appender.screen.Threshold = WARN
 :wq
 ```
-This sets conservative logging on the console but you can always extend it with environment variables if required. Conservative logging allows using it with systemd managed service without flooding the journal. And finally configure service itself. Note below certificate references are pointing to the place you install certificates for NGINX, so may need to adjust it. The dhparams technically is not required for TLS1.3 as it uses pre-set groups, but we'll generate it nevertheless if you'd like to use TLS1.1 at some point.
+This sets conservative logging on the console but you can always extend it with environment variables if required. Conservative logging allows using it with systemd managed service without flooding the journal. And finally configure service itself. Note below certificate references are pointing to the place you install certificates for NGINX, so may need to adjust it. The dhparams technically is not required for TLS1.3 as it uses pre-set groups, but we'll generate it nevertheless if you'd like to use TLS1.1 at some point. 
 ```
 vim /etc/djabberd/djabberd.conf
 SSLCertificateFile /etc/ssl/certs/cert.pem
@@ -179,6 +179,28 @@ ClientSSLTransport DJabberd::Connection::ClientIn
         </Plugin>
         <Plugin DJabberd::Plugin::Privacy::InMemoryOnly />
 </VHost>
+```
+SSL-Offload port (nginx fronting) is configured as `/tmp/_djabberd.sock` with group override to `http` - adjust it to match nginx group.
+The fronting configuration is as simple as this:
+```
+stream {
+    server {
+        listen               5223 ssl;
+        listen          [::]:5223 ssl;
+        proxy_pass           unix:/tmp/_djabberd.sock;
+        ssl_certificate      /etc/ssl/certs/ec.full.pem;
+        ssl_certificate_key  /etc/ssl/private/ec.cert.key;
+
+        ssl_session_cache    shared:TLS:60m;
+        ssl_session_timeout  30m;
+
+        ssl_protocols TLSv1.2 TLSv1.3;
+
+        ssl_ciphers "DHE:ECDHE:SHA2:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4:!ARIA:!DSS:!SEED:!SSLv3";
+        ssl_prefer_server_ciphers on;
+        ssl_dhparam /etc/ssl/dhparam.pem;
+    }
+}
 ```
 All SQLite databases will be created in home directory (/srv/xmpp). For HTTP Upload additional NGINX configuration needs to be applied - to setup upload FCGI handler at location /xmpp/upload:
 ```
