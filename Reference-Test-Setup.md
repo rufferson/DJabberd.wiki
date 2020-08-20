@@ -180,7 +180,7 @@ ClientSSLTransport DJabberd::Connection::ClientIn
         <Plugin DJabberd::Plugin::Privacy::InMemoryOnly />
 </VHost>
 ```
-SSL-Offload port (nginx fronting) is configured as `/tmp/_djabberd.sock` with group override to `http` - adjust it to match nginx group.
+SSL-Offload port (nginx fronting) is configured as `/tmp/_djabberd.sock` with group override to `http`. You may need to adjust it to match your nginx group and also make sure the djabberd user (eg `xmpp`) is member of that group - so that user can do chgrp call. Or you may simply run djabberd under the same user as http server and remove `g+http` part whatsoever.
 The fronting configuration is as simple as this:
 ```
 stream {
