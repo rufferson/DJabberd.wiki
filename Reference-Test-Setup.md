@@ -129,6 +129,7 @@ ClientSSLTransport DJabberd::Connection::ClientIn
                 Database roster.sqlite
         </Plugin>
 
+        <Plugin DJabberd::Plugin::VCard::PEP/>
         <Plugin DJabberd::Plugin::PrivateStorage::SpoolDirectory>
                 Directory /srv/xmpp/private_storage
         </Plugin>
@@ -163,8 +164,7 @@ ClientSSLTransport DJabberd::Connection::ClientIn
                 ServiceURI turns:im.ruff.mobi:8443?transport=tcp
                 ServiceCreds stc:im.ruff.mobi?hmac=sha1&psk=DJabberWocky
         </Plugin>
-        <Plugin DJabberd::Plugin::PEP />
-        <Plugin DJabberd::Plugin::VCard::PEP/>
+        <Plugin DJabberd::Plugin::PEP::Spool />
         <Plugin DJabberd::Plugin::Carbons />
         <Plugin DJabberd::Plugin::Push />
 
